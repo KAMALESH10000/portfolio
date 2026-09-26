@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kamalesh K | Resume</title>
+
+    <style>
+        :root {
+            --primary: #0b8fae;
+            --primary-dark: #086b83;
+            --text: #17202a;
+            --muted: #667085;
+            --border: #dfe7ec;
+            --light: #f4f8fa;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(
+                135deg,
+                #eef7fa,
+                #f8fbfc,
+                #edf5f7
+            );
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .resume {
+            width: min(1100px, calc(100% - 30px));
+            margin: 30px auto;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.10);
+        }
+
+        /* ================= HEADER ================= */
+
+        .header {
+            background: linear-gradient(
+                120deg,
+                var(--primary-dark),
+                var(--primary)
+            );
+            color: white;
+            padding: 40px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .header-content {
+            flex: 1;
+        }
+
+        .small-title {
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.85;
+            margin-bottom: 5px;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+
+        .designation {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 10px;
+            margin-bottom: 18px;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            font-size: 14px;
+        }
+
+        .contact a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        .profile-image {
+            width: 135px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 16px;
+            border: 5px solid white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+        }
+
+        /* ================= CONTENT ================= */
+
+        .content {
+            padding: 40px 50px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--primary-dark);
+            font-size: 15px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .section-title::after {
+            content: "";
+            height: 1px;
+            flex: 1;
+            background: var(--border);
+        }
+
+        /* ================= SUMMARY ================= */
+
+        .summary {
+            background: var(--light);
+            border-left: 4px solid var(--primary);
+            padding: 16px 18px;
+            border-radius: 0 12px 12px 0;
+            color: #344054;
+            font-size: 15px;
+        }
+
+        /* ================= SKILLS ================= */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            padding: 7px 13px;
+            border-radius: 30px;
+            background: #e9f7fa;
+            border: 1px solid #cbeaf0;
+            color: #075d70;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        /* ================= EDUCATION ================= */
+
+        .education-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .education {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 20px;
+            padding: 17px 20px;
+            border: 1px solid var(--border);
+            background: var(--light);
+            border-radius: 14px;
+        }
+
+        .education h3 {
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .education p {
+            font-size: 13px;
+            color: #475467;
+        }
+
+        .year {
+            color: var(--primary-dark);
+            font-size: 13px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        /* ================= CARDS ================= */
+
+        .card {
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 15px;
+            background: white;
+            transition: .25s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .07);
+            border-color: #b9dce5;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .card h3 {
+            font-size: 17px;
+            margin-bottom: 3px;
+        }
+
+        .subtitle {
+            color: #475467;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .date {
+            background: #eff9fb;
+            color: var(--primary-dark);
+            padding: 6px 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .description {
+            color: #475467;
+            font-size: 14px;
+            margin-top: 12px;
+        }
+
+        .label {
+            display: block;
+            margin-top: 12px;
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* ================= CERTIFICATIONS ================= */
+
+        .certifications {
+            display: grid;
+            gap: 12px;
+        }
+
+        .certificate {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 15px 17px;
+            background: white;
+        }
+
+        .certificate h3 {
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+
+        .certificate p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* ================= TWO COLUMN ================= */
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        /* ================= PERSONAL DETAILS ================= */
+
+        .details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 25px;
+        }
+
+        .detail {
+            padding-bottom: 9px;
+            border-bottom: 1px dashed var(--border);
+            font-size: 13px;
+        }
+
+        .detail strong {
+            color: #344054;
+        }
+
+        .full {
+            grid-column: 1 / -1;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            text-align: center;
+            padding: 18px;
+            background: #f8fafb;
+            border-top: 1px solid var(--border);
+            color: #98a2b3;
+            font-size: 12px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 768px) {
+
+            .resume {
+                width: 100%;
+                margin: 0;
+                border-radius: 0;
+            }
+
+            .header {
+                padding: 30px 22px;
+                flex-direction: column-reverse;
+                align-items: flex-start;
+            }
+
+            .profile-image {
+                width: 110px;
+                height: 130px;
+            }
+
+            .header h1 {
+                font-size: 38px;
+            }
+
+            .content {
+                padding: 30px 22px;
+            }
+
+            .card-header {
+                flex-direction: column;
+            }
+
+            .date {
+                width: max-content;
+            }
+
+            .education {
+                grid-template-columns: 1fr;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .details {
+                grid-template-columns: 1fr;
+            }
+
+            .full {
+                grid-column: auto;
+            }
+        }
+
+        /* ================= PRINT ================= */
+
+        @media print {
+
+            body {
+                background: white;
+            }
+
+            .resume {
+                width: 100%;
+                margin: 0;
+                box-shadow: none;
+                border-radius: 0;
+            }
+
+            .card:hover {
+                transform: none;
+                box-shadow: none;
+            }
+
+            a {
+                color: inherit !important;
+                text-decoration: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="header-content">
+
+            <div class="small-title">
+                Resume / Portfolio Profile
+            </div>
+
+            <h1>KAMALESH K</h1>
+
+            <div class="designation">
+                B.Sc. — Computer Technology
+            </div>
+
+            <div class="contact">
+
+                <span>? +91-8946067882</span>
+
+                <span>
+                    ? kamalesh.k1231@gmail.com
+                </span>
+
+                <span>
+                    ?? Dharmapuri, Tamil Nadu, India - 636701
+                </span>
+
+                <a
+                    href="https://www.linkedin.com/in/kamalesh-k30"
+                    target="_blank">
+                    LinkedIn Profile
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Replace profile.jpg with your actual image -->
+        <img
+            src="profile.jpg"
+            alt="Kamalesh K"
+            class="profile-image">
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="content">
+
+
+        <!-- PROFESSIONAL SUMMARY -->
+
+        <section>
+
+            <h2 class="section-title">
+                Professional Summary
+            </h2>
+
+            <div class="summary">
+
+                Seeking competitive and challenging environment
+                to contribute effectively to the organization
+                and establish a successful career.
+
+            </div>
+
+        </section>
+
+
+        <!-- KEY EXPERTISE -->
+
+        <section>
+
+            <h2 class="section-title">
+                Key Expertise
+            </h2>
+
+            <div class="skills">
+
+                <span class="skill">Java</span>
+
+                <span class="skill">Python</span>
+
+                <span class="skill">AWS Cloud</span>
+
+                <span class="skill">React.js</span>
+
+                <span class="skill">Git & GitHub</span>
+
+                <span class="skill">
+                    Data Visualization
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section>
+
+            <h2 class="section-title">
+                Education
+            </h2>
+
+            <div class="education-list">
+
+
+                <div class="education">
+
+                    <div>
+
+                        <h3>
+                            Sona College of Technology, Salem
+                        </h3>
+
+                        <p>
+                            MCA — Computer Applications
+                            (Full Time)
+                            · Percentage: 76 / 100
+                        </p>
+
+                    </div>
+
+                    <div class="year">
+                        2025 – 2027
+                    </div>
+
+                </div>
+
+
+                <div class="education">
+
+                    <div>
+
+                        <h3>
+                            PSG College of Arts & Science,
+                            Coimbatore
+                        </h3>
+
+                        <p>
+                            B.Sc. — Computer Technology
+                            · Percentage: 76.60 / 100
+                        </p>
+
+                    </div>
+
+                    <div class="year">
+                        2022 – 2025
+                    </div>
+
+                </div>
+
+
+                <div class="education">
+
+                    <div>
+
+                        <h3>
+                            Sri Vijay Vidyalaya Matric
+                            Higher Secondary School,
+                            Dharmapuri
+                        </h3>
+
+                        <p>
+                            12th · HSLC
+                            · Percentage: 69 / 100
+                        </p>
+
+                    </div>
+
+                    <div class="year">
+                        2022
+                    </div>
+
+                </div>
+
+
+                <div class="education">
+
+                    <div>
+
+                        <h3>
+                            Sri Vijay Vidyalaya Matric
+                            Higher Secondary School,
+                            Dharmapuri
+                        </h3>
+
+                        <p>
+                            10th · SSLC
+                            · Percentage: 73.60 / 100
+                        </p>
+
+                    </div>
+
+                    <div class="year">
+                        2020
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERNSHIP -->
+
+        <section>
+
+            <h2 class="section-title">
+                Internship
+            </h2>
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Cresent Infotech
+                        </h3>
+
+                        <div class="subtitle">
+                            IT / Computers — Software
+                            · Web Developer
+                        </div>
+
+                    </div>
+
+                    <div class="date">
+                        27 May 2024 – 12 Jun 2024
+                    </div>
+
+                </div>
+
+                <p class="description">
+
+                    During my 15-day internship at Crescent
+                    Infotech, I gained practical experience
+                    in software development and IT-related
+                    work.
+
+                    I applied my B.Sc. Computer Technology
+                    knowledge to real-world projects,
+                    enhancing my problem-solving and
+                    teamwork skills.
+
+                    I also gained insight into industry
+                    practices and the workflow of a
+                    technology company.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+
+        <section>
+
+            <h2 class="section-title">
+                Projects
+            </h2>
+
+
+            <!-- PROJECT 1 -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Online Healthcare
+                            Consultation System
+                        </h3>
+
+                        <div class="subtitle">
+                            Mentor: Ms. A. Suhana Nafais
+                        </div>
+
+                    </div>
+
+                    <div class="date">
+                        20 Jan 2026 – 04 May 2026
+                    </div>
+
+                </div>
+
+                <span class="label">
+                    Key Skills
+                </span>
+
+                <p class="description">
+
+                    React.js, Node.js, AWS Lambda,
+                    Amazon DynamoDB, AWS S3,
+                    API Gateway, Cloud Computing,
+                    Serverless Architecture
+
+                </p>
+
+                <p class="description">
+
+                    Developed a serverless cloud-based
+                    healthcare consultation application
+                    using AWS services.
+
+                    The system enables patients to register,
+                    book appointments, view prescriptions,
+                    and track medical history online.
+
+                    Implemented secure authentication,
+                    appointment management, database
+                    handling, and cloud storage to improve
+                    accessibility and scalability.
+
+                </p>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Bus Tracking System
+                        </h3>
+
+                        <div class="subtitle">
+                            Android Application
+                            · Mentor: Padmavathi
+                        </div>
+
+                    </div>
+
+                    <div class="date">
+                        04 Dec 2024 – 25 Apr 2025
+                    </div>
+
+                </div>
+
+                <p class="description">
+
+                    Designed and developed a real-time
+                    Android application to track city
+                    buses using GPS and web services.
+
+                    Users can search routes by source
+                    and destination, view live bus
+                    locations, and reduce waiting times.
+
+                    Implemented using Android Studio,
+                    SQL Server and .NET web services.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESEARCH -->
+
+        <section>
+
+            <h2 class="section-title">
+                Publication / Research
+            </h2>
+
+            <div class="card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Smart Expenses Tracking System
+                        </h3>
+
+                        <div class="subtitle">
+                            Research Paper · International
+                            Journal of Engineering Research
+                            and Development (IJERD)
+                        </div>
+
+                    </div>
+
+                    <div class="date">
+                        25 Apr 2025
+                    </div>
+
+                </div>
+
+                <p class="description">
+
+                    <strong>Mentor:</strong>
+                    Padmavathi
+
+                    &nbsp; | &nbsp;
+
+                    <strong>No. of Authors:</strong>
+                    3
+
+                </p>
+
+                <p class="description">
+
+                    <strong>Key Skills:</strong>
+                    Java, Web Development,
+                    Database Management, UI Design,
+                    Financial Data Analysis,
+                    System Design
+
+                </p>
+
+                <p class="description">
+
+                    A research-based application developed
+                    to help individuals monitor and manage
+                    their daily financial activities
+                    efficiently.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CERTIFICATIONS -->
+
+        <section>
+
+            <h2 class="section-title">
+                Assessments / Certifications
+            </h2>
+
+            <div class="certifications">
+
+
+                <div class="certificate">
+
+                    <h3>
+                        Mobile Application Development
+                    </h3>
+
+                    <p>
+                        Provider: Value Added Course
+                        · Value Added Course on Android
+                        App Development for six-month.
+                    </p>
+
+                </div>
+
+
+                <div class="certificate">
+
+                    <h3>
+                        Design Thinking
+                    </h3>
+
+                    <p>
+                        Provider: NPTEL
+                        · Certificate Course on
+                        Design Thinking.
+                    </p>
+
+                </div>
+
+
+                <div class="certificate">
+
+                    <h3>
+                        Building Modern Web Applications
+                        with AI
+                    </h3>
+
+                    <p>
+                        Provider: SymphoZen Labs
+                        · AI Integration, Web Application
+                        Development, Modern Web Technologies,
+                        Application Development
+                    </p>
+
+                </div>
+
+
+                <div class="certificate">
+
+                    <h3>
+                        Data Processing and Visualisation
+                    </h3>
+
+                    <p>
+                        Provider: NASSCOM FutureSkills Prime
+                        · Data Processing, Data Visualization,
+                        Data Analysis, Data Management
+                    </p>
+
+                </div>
+
+
+                <div class="certificate">
+
+                    <h3>
+                        Acquiring Data
+                    </h3>
+
+                    <p>
+                        Provider: NASSCOM FutureSkills Prime
+                        · Data Acquisition, Data Collection,
+                        Data Preparation, Data Analysis
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERESTS + PERSONAL DETAILS -->
+
+        <div class="two-column">
+
+
+            <!-- INTERESTS -->
+
+            <section>
+
+                <h2 class="section-title">
+                    Interests / Hobbies
+                </h2>
+
+                <div class="summary">
+
+                    Coding practice, learning new tools,
+                    reading tech articles, and strategic
+                    games.
+
+                </div>
+
+            </section>
+
+
+            <!-- PERSONAL DETAILS -->
+
+            <section>
+
+                <h2 class="section-title">
+                    Personal Details
+                </h2>
+
+                <div class="details">
+
+                    <div class="detail">
+                        <strong>Gender:</strong>
+                        Male
+                    </div>
+
+                    <div class="detail">
+                        <strong>Date of Birth:</strong>
+                        03 Jul, 2004
+                    </div>
+
+                    <div class="detail">
+                        <strong>Marital Status:</strong>
+                        Single
+                    </div>
+
+                    <div class="detail">
+                        <strong>Languages:</strong>
+                        English, Tamil
+                    </div>
+
+                    <div class="detail">
+                        <strong>Phone:</strong>
+                        +91-8946067882,
+                        +91-9943561054
+                    </div>
+
+                    <div class="detail">
+                        <strong>Email:</strong>
+                        kamalesh.k1231@gmail.com
+                    </div>
+
+                    <div class="detail full">
+                        <strong>Address:</strong>
+                        79/180 Mgr Nagar Kumarasamy
+                        Pettai Post, Dharmapuri,
+                        Tamil Nadu, India - 636701
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        Kamalesh K · Professional Resume
+
+    </footer>
+
+</div>
+
+</body>
+</html>
